@@ -84,12 +84,15 @@ h1 {
   letter-spacing: -0.06em;
 }
 
-h1 span { display: block; }
+/* Mobil: vars är / vi på väg / boyz. Dator: vars är vi / på väg boyz. */
+h1 span { white-space: nowrap; }
+
+h1 span:nth-child(1)::after, h1 span:nth-child(3)::after { content: "\A"; white-space: pre; }
 
 @media (min-aspect-ratio: 1/1) {
-  h1 { font-size: min(15.6vw, 36svh); }
-  h1 span { display: inline; }
-  h1 span:last-child { display: block; text-align: right; }
+  h1 { font-size: min(18.4vw, 34svh); }
+  h1 span:nth-child(1)::after, h1 span:nth-child(3)::after { content: none; }
+  h1 span:nth-child(2)::after { content: "\A"; white-space: pre; }
 }
 
 /* Släppt ledtråd */
