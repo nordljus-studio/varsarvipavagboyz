@@ -1,22 +1,37 @@
 <!doctype html>
+<!--
+  Snyggt försök.
+  Ledtrådar som inte är släppta finns inte här. Inte någon annanstans heller.
+-->
 <html lang="sv">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#0b0b0a">
+  <meta name="theme-color" content="#ff4b1f">
   <title>varsärvipåvägboyz.se</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
+  <script src="ledtradar.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <main>
-    <h1 aria-label="varsärvipåvägboyz.se">
-      <span>varsär</span>
-      <span>vipåväg</span>
-      <span>boyz.se</span>
-    </h1>
-    <p>Kommer snart</p>
+  <header class="topp">
+    <a href="#start">varsärvipåvägboyz</a>
+    <nav aria-label="Ledtrådar" id="meny"></nav>
+  </header>
+
+  <main id="sida">
+    <section class="skarm start aktiv" id="start" data-bg="#ff4b1f" data-fg="#14110f">
+      <picture class="bild">
+        <source media="(max-aspect-ratio: 1/1)" srcset="bilder/skynke-hog.jpg">
+        <img src="bilder/skynke-bred.jpg" alt="Något hemligt under ett orange skynke">
+      </picture>
+      <h1 aria-label="varsärvipåvägboyz">
+        <span>varsär</span><span>vipåväg</span><span>boyz</span>
+      </h1>
+      <p class="ingress" id="lage">Ledtrådarna kräver JavaScript.</p>
+    </section>
   </main>
 </body>
 </html>
